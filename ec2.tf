@@ -4,7 +4,7 @@ provider "aws" {
 
 resource "aws_instance" "myvm" {
   ami           = "ami-0ffef61f6dc37ae89"
-  instance_type = "t3.micro"
+  instance_type = "t3.small"
 
   tags = {
     Name = "HelloWorld"
